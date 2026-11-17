@@ -1,6 +1,6 @@
 # Build learning paths in an unfamiliar stack
 
-Everything you need to build and submit. The skill graph and the decision log template sit next to this file. Questions go to the #hackathons channel in the network Slack; clarifications are shared with everyone.
+Everything you need to build and submit. The skill graph and the decision log template sit next to this file. Questions go to the #hackathon channel in the network Slack; clarifications are shared with everyone.
 
 ## Your kickoff email
 
