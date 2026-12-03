@@ -28,10 +28,10 @@ You need git and a coding agent signed in with your own account.
 ## Helpful guides
 
 From Proxify's [Agentic Engineering](https://agentic.proxify.io) guide:
-- [Writing CLAUDE.md](https://agentic.proxify.io/setup/claude-md): what makes an instruction file work, and what makes it worse than none.
-- [Context Distribution](https://agentic.proxify.io/patterns/distribution): how knowledge reaches an agent at the right time, through `CLAUDE.md`, skills and agents.
-- [Hooks Playbook](https://agentic.proxify.io/setup/hooks-playbook): patterns for combining hooks, and when to block rather than remind.
-- [Secrets & Sandboxing](https://agentic.proxify.io/setup/secrets-safety): which settings actually keep a secret away from the model.
+- [Agentic Engineering](https://agentic.proxify.io/patterns/agentic-engineering): the shift from coding with AI assistance to delegating work to AI agents.
+- [The Maturity Ladder](https://agentic.proxify.io/patterns/maturity-ladder): four levels of working with AI, from vibe coding to production-grade engineering.
+- [Robots-First Engineering](https://agentic.proxify.io/patterns/robots-first): designing specs, code and workflows for agents to carry out.
+- [Vocabulary](https://agentic.proxify.io/reference/vocabulary): the named problems of working with agents and the moves that fix them.
 
 ## The five core capabilities of your solution
 
