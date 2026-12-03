@@ -25,14 +25,6 @@ You need git and a coding agent signed in with your own account.
 
 **Never keep a secret.** No keys, tokens or `.env` values in your repo, your logs or the data your service stores.
 
-## Helpful guides
-
-From Proxify's [Agentic Engineering](https://agentic.proxify.io) guide:
-- [Agentic Engineering](https://agentic.proxify.io/patterns/agentic-engineering): the shift from coding with AI assistance to delegating work to AI agents.
-- [The Maturity Ladder](https://agentic.proxify.io/patterns/maturity-ladder): four levels of working with AI, from vibe coding to production-grade engineering.
-- [Robots-First Engineering](https://agentic.proxify.io/patterns/robots-first): designing specs, code and workflows for agents to carry out.
-- [Vocabulary](https://agentic.proxify.io/reference/vocabulary): the named problems of working with agents and the moves that fix them.
-
 ## The five core capabilities of your solution
 
 All five core capabilities must be shown working on screen in your demo.
